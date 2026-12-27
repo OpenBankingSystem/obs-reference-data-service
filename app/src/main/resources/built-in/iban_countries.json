@@ -1,0 +1,712 @@
+{
+ "code": "iban_countries",
+ "name": "Довжина та формат IBAN за країнами",
+ "basis": "SWIFT IBAN Registry, release 99",
+ "entries": [
+  {
+   "code": "AD",
+   "name": "Андорра",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "8n,12c"
+   }
+  },
+  {
+   "code": "AE",
+   "name": "Об'єднані Арабські Емірати",
+   "attributes": {
+    "LENGTH": "23",
+    "BBAN_FORMAT": "3n,16n"
+   }
+  },
+  {
+   "code": "AL",
+   "name": "Албанія",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "8n,16c"
+   }
+  },
+  {
+   "code": "AT",
+   "name": "Австрія",
+   "attributes": {
+    "LENGTH": "20",
+    "BBAN_FORMAT": "16n"
+   }
+  },
+  {
+   "code": "AZ",
+   "name": "Азербайджан",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "4a,20c"
+   }
+  },
+  {
+   "code": "BA",
+   "name": "Боснія і Герцеговина",
+   "attributes": {
+    "LENGTH": "20",
+    "BBAN_FORMAT": "16n"
+   }
+  },
+  {
+   "code": "BE",
+   "name": "Бельгія",
+   "attributes": {
+    "LENGTH": "16",
+    "BBAN_FORMAT": "12n"
+   }
+  },
+  {
+   "code": "BG",
+   "name": "Болгарія",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "4a,6n,8c"
+   }
+  },
+  {
+   "code": "BH",
+   "name": "Бахрейн",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "4a,14c"
+   }
+  },
+  {
+   "code": "BI",
+   "name": "Бурунді",
+   "attributes": {
+    "LENGTH": "27"
+   }
+  },
+  {
+   "code": "BR",
+   "name": "Бразилія",
+   "attributes": {
+    "LENGTH": "29",
+    "BBAN_FORMAT": "23n,1a,1c"
+   }
+  },
+  {
+   "code": "BY",
+   "name": "Білорусь",
+   "attributes": {
+    "LENGTH": "28"
+   }
+  },
+  {
+   "code": "CH",
+   "name": "Швейцарія",
+   "attributes": {
+    "LENGTH": "21",
+    "BBAN_FORMAT": "5n,12c"
+   }
+  },
+  {
+   "code": "CR",
+   "name": "Коста-Рика",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "18n"
+   }
+  },
+  {
+   "code": "CY",
+   "name": "Кіпр",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "8n,16c"
+   }
+  },
+  {
+   "code": "CZ",
+   "name": "Чехія",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "20n"
+   }
+  },
+  {
+   "code": "DE",
+   "name": "Німеччина",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "18n"
+   }
+  },
+  {
+   "code": "DJ",
+   "name": "Джибуті",
+   "attributes": {
+    "LENGTH": "27"
+   }
+  },
+  {
+   "code": "DK",
+   "name": "Данія",
+   "attributes": {
+    "LENGTH": "18",
+    "BBAN_FORMAT": "14n"
+   }
+  },
+  {
+   "code": "DO",
+   "name": "Домініканська Республіка",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "4c,20n"
+   }
+  },
+  {
+   "code": "EE",
+   "name": "Естонія",
+   "attributes": {
+    "LENGTH": "20",
+    "BBAN_FORMAT": "16n"
+   }
+  },
+  {
+   "code": "EG",
+   "name": "Єгипет",
+   "attributes": {
+    "LENGTH": "29",
+    "BBAN_FORMAT": "25n"
+   }
+  },
+  {
+   "code": "ES",
+   "name": "Іспанія",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "20n"
+   }
+  },
+  {
+   "code": "FI",
+   "name": "Фінляндія",
+   "attributes": {
+    "LENGTH": "18",
+    "BBAN_FORMAT": "14n"
+   }
+  },
+  {
+   "code": "FK",
+   "name": "Фолклендські Острови (Мальвінські)",
+   "attributes": {
+    "LENGTH": "18",
+    "BBAN_FORMAT": "2a,12n"
+   }
+  },
+  {
+   "code": "FO",
+   "name": "Фарерські Острови",
+   "attributes": {
+    "LENGTH": "18",
+    "BBAN_FORMAT": "14n"
+   }
+  },
+  {
+   "code": "FR",
+   "name": "Франція",
+   "attributes": {
+    "LENGTH": "27",
+    "BBAN_FORMAT": "10n,11c,2n"
+   }
+  },
+  {
+   "code": "GB",
+   "name": "Сполучене Королівство Великої Британії та Північної Ірландії",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "4a,14n"
+   }
+  },
+  {
+   "code": "GE",
+   "name": "Грузія",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "2a,16n"
+   }
+  },
+  {
+   "code": "GI",
+   "name": "Гібралтар",
+   "attributes": {
+    "LENGTH": "23",
+    "BBAN_FORMAT": "4a,15c"
+   }
+  },
+  {
+   "code": "GL",
+   "name": "Гренландія",
+   "attributes": {
+    "LENGTH": "18",
+    "BBAN_FORMAT": "14n"
+   }
+  },
+  {
+   "code": "GR",
+   "name": "Греція",
+   "attributes": {
+    "LENGTH": "27",
+    "BBAN_FORMAT": "7n,16c"
+   }
+  },
+  {
+   "code": "GT",
+   "name": "Гватемала",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "4c,20c"
+   }
+  },
+  {
+   "code": "HN",
+   "name": "Гондурас",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "4a,20n"
+   }
+  },
+  {
+   "code": "HR",
+   "name": "Хорватія",
+   "attributes": {
+    "LENGTH": "21",
+    "BBAN_FORMAT": "17n"
+   }
+  },
+  {
+   "code": "HU",
+   "name": "Угорщина",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "24n"
+   }
+  },
+  {
+   "code": "IE",
+   "name": "Ірландія",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "4a,6n,8n"
+   }
+  },
+  {
+   "code": "IL",
+   "name": "Ізраїль",
+   "attributes": {
+    "LENGTH": "23",
+    "BBAN_FORMAT": "19n"
+   }
+  },
+  {
+   "code": "IQ",
+   "name": "Ірак",
+   "attributes": {
+    "LENGTH": "23",
+    "BBAN_FORMAT": "4a,15n"
+   }
+  },
+  {
+   "code": "IS",
+   "name": "Ісландія",
+   "attributes": {
+    "LENGTH": "26",
+    "BBAN_FORMAT": "22n"
+   }
+  },
+  {
+   "code": "IT",
+   "name": "Італія",
+   "attributes": {
+    "LENGTH": "27",
+    "BBAN_FORMAT": "1a,10n,12c"
+   }
+  },
+  {
+   "code": "JO",
+   "name": "Йорданія",
+   "attributes": {
+    "LENGTH": "30",
+    "BBAN_FORMAT": "4a,4n,18c"
+   }
+  },
+  {
+   "code": "KW",
+   "name": "Кувейт",
+   "attributes": {
+    "LENGTH": "30",
+    "BBAN_FORMAT": "4a,22c"
+   }
+  },
+  {
+   "code": "KZ",
+   "name": "Казахстан",
+   "attributes": {
+    "LENGTH": "20",
+    "BBAN_FORMAT": "3n,13c"
+   }
+  },
+  {
+   "code": "LB",
+   "name": "Ліван",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "4n,20c"
+   }
+  },
+  {
+   "code": "LC",
+   "name": "Сент-Люсія",
+   "attributes": {
+    "LENGTH": "32",
+    "BBAN_FORMAT": "4a,24c"
+   }
+  },
+  {
+   "code": "LI",
+   "name": "Ліхтенштейн",
+   "attributes": {
+    "LENGTH": "21",
+    "BBAN_FORMAT": "5n,12c"
+   }
+  },
+  {
+   "code": "LT",
+   "name": "Литва",
+   "attributes": {
+    "LENGTH": "20",
+    "BBAN_FORMAT": "16n"
+   }
+  },
+  {
+   "code": "LU",
+   "name": "Люксембург",
+   "attributes": {
+    "LENGTH": "20",
+    "BBAN_FORMAT": "3n,13c"
+   }
+  },
+  {
+   "code": "LV",
+   "name": "Латвія",
+   "attributes": {
+    "LENGTH": "21",
+    "BBAN_FORMAT": "4a,13c"
+   }
+  },
+  {
+   "code": "LY",
+   "name": "Лівія",
+   "attributes": {
+    "LENGTH": "25",
+    "BBAN_FORMAT": "21n"
+   }
+  },
+  {
+   "code": "MC",
+   "name": "Монако",
+   "attributes": {
+    "LENGTH": "27",
+    "BBAN_FORMAT": "10n,11c,2n"
+   }
+  },
+  {
+   "code": "MD",
+   "name": "Молдова (Республіка)",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "2c,18c"
+   }
+  },
+  {
+   "code": "ME",
+   "name": "Чорногорія",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "18n"
+   }
+  },
+  {
+   "code": "MK",
+   "name": "Північна Македонія",
+   "attributes": {
+    "LENGTH": "19",
+    "BBAN_FORMAT": "3n,10c,2n"
+   }
+  },
+  {
+   "code": "MN",
+   "name": "Монголія",
+   "attributes": {
+    "LENGTH": "20",
+    "BBAN_FORMAT": "4n,12n"
+   }
+  },
+  {
+   "code": "MR",
+   "name": "Мавританія",
+   "attributes": {
+    "LENGTH": "27",
+    "BBAN_FORMAT": "23n"
+   }
+  },
+  {
+   "code": "MT",
+   "name": "Мальта",
+   "attributes": {
+    "LENGTH": "31",
+    "BBAN_FORMAT": "4a,5n,18c"
+   }
+  },
+  {
+   "code": "MU",
+   "name": "Маврикій",
+   "attributes": {
+    "LENGTH": "30",
+    "BBAN_FORMAT": "4a,19n,3a"
+   }
+  },
+  {
+   "code": "NI",
+   "name": "Нікарагуа",
+   "attributes": {
+    "LENGTH": "28"
+   }
+  },
+  {
+   "code": "NL",
+   "name": "Нідерланди",
+   "attributes": {
+    "LENGTH": "18",
+    "BBAN_FORMAT": "4a,10n"
+   }
+  },
+  {
+   "code": "NO",
+   "name": "Норвегія",
+   "attributes": {
+    "LENGTH": "15",
+    "BBAN_FORMAT": "11n"
+   }
+  },
+  {
+   "code": "OM",
+   "name": "Оман",
+   "attributes": {
+    "LENGTH": "23",
+    "BBAN_FORMAT": "3n,16c"
+   }
+  },
+  {
+   "code": "PK",
+   "name": "Пакистан",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "4a,16c"
+   }
+  },
+  {
+   "code": "PL",
+   "name": "Польща",
+   "attributes": {
+    "LENGTH": "28",
+    "BBAN_FORMAT": "24n"
+   }
+  },
+  {
+   "code": "PS",
+   "name": "Палестина (Держава)",
+   "attributes": {
+    "LENGTH": "29",
+    "BBAN_FORMAT": "4a,21c"
+   }
+  },
+  {
+   "code": "PT",
+   "name": "Португалія",
+   "attributes": {
+    "LENGTH": "25",
+    "BBAN_FORMAT": "21n"
+   }
+  },
+  {
+   "code": "QA",
+   "name": "Катар",
+   "attributes": {
+    "LENGTH": "29",
+    "BBAN_FORMAT": "4a,21c"
+   }
+  },
+  {
+   "code": "RO",
+   "name": "Румунія",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "4a,16c"
+   }
+  },
+  {
+   "code": "RS",
+   "name": "Сербія",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "18n"
+   }
+  },
+  {
+   "code": "RU",
+   "name": "Російська Федерація",
+   "attributes": {
+    "LENGTH": "33",
+    "BBAN_FORMAT": "14n,15c"
+   }
+  },
+  {
+   "code": "SA",
+   "name": "Саудівська Аравія",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "2n,18c"
+   }
+  },
+  {
+   "code": "SC",
+   "name": "Сейшельські Острови",
+   "attributes": {
+    "LENGTH": "31",
+    "BBAN_FORMAT": "4a,20n,3a"
+   }
+  },
+  {
+   "code": "SD",
+   "name": "Судан",
+   "attributes": {
+    "LENGTH": "18",
+    "BBAN_FORMAT": "14n"
+   }
+  },
+  {
+   "code": "SE",
+   "name": "Швеція",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "20n"
+   }
+  },
+  {
+   "code": "SI",
+   "name": "Словенія",
+   "attributes": {
+    "LENGTH": "19",
+    "BBAN_FORMAT": "15n"
+   }
+  },
+  {
+   "code": "SK",
+   "name": "Словаччина",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "20n"
+   }
+  },
+  {
+   "code": "SM",
+   "name": "Сан-Марино",
+   "attributes": {
+    "LENGTH": "27",
+    "BBAN_FORMAT": "1a,10n,12c"
+   }
+  },
+  {
+   "code": "SO",
+   "name": "Сомалі",
+   "attributes": {
+    "LENGTH": "23"
+   }
+  },
+  {
+   "code": "ST",
+   "name": "Сан-Томе і Принсіпі",
+   "attributes": {
+    "LENGTH": "25",
+    "BBAN_FORMAT": "21n"
+   }
+  },
+  {
+   "code": "SV",
+   "name": "Сальвадор",
+   "attributes": {
+    "LENGTH": "28"
+   }
+  },
+  {
+   "code": "TL",
+   "name": "Тимор-Лешті",
+   "attributes": {
+    "LENGTH": "23",
+    "BBAN_FORMAT": "19n"
+   }
+  },
+  {
+   "code": "TN",
+   "name": "Туніс",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "20n"
+   }
+  },
+  {
+   "code": "TR",
+   "name": "Туреччина",
+   "attributes": {
+    "LENGTH": "26",
+    "BBAN_FORMAT": "5n,1n,16c"
+   }
+  },
+  {
+   "code": "UA",
+   "name": "Україна",
+   "attributes": {
+    "LENGTH": "29"
+   }
+  },
+  {
+   "code": "VA",
+   "name": "Святий Престол",
+   "attributes": {
+    "LENGTH": "22",
+    "BBAN_FORMAT": "3n,15n"
+   }
+  },
+  {
+   "code": "VG",
+   "name": "Віргінські Острови (Британія)",
+   "attributes": {
+    "LENGTH": "24",
+    "BBAN_FORMAT": "4a,16n"
+   }
+  },
+  {
+   "code": "XK",
+   "name": "Косово",
+   "attributes": {
+    "LENGTH": "20",
+    "BBAN_FORMAT": "4n,10n,2n"
+   }
+  },
+  {
+   "code": "YE",
+   "name": "Ємен",
+   "attributes": {
+    "LENGTH": "30",
+    "BBAN_FORMAT": "4a,4n,18c"
+   }
+  }
+ ]
+}

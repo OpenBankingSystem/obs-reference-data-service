@@ -1,0 +1,130 @@
+syntax = "proto3";
+package obs.reference.v1;
+
+import "google/protobuf/timestamp.proto";
+
+option java_package = "ua.obs.reference.api.v1";
+option java_multiple_files = true;
+option java_outer_classname = "ReferenceDataProtocol";
+
+// Shared directories and official exchange rates for OBS services. Reads require an
+// allowlisted mTLS workload. The data is public and carries no client context.
+service ReferenceDataService {
+  rpc ListDirectories(ListDirectoriesRequest) returns (ListDirectoriesResponse);
+  // Browse or search one directory.
+  rpc ListEntries(ListEntriesRequest) returns (ListEntriesResponse);
+  // Resolve up to 100 codes from any directories in one call. Every key gets an answer.
+  rpc LookupEntries(LookupEntriesRequest) returns (LookupEntriesResponse);
+  // Official hryvnia rates in force on a day.
+  rpc GetOfficialRates(GetOfficialRatesRequest) returns (OfficialRates);
+}
+
+// Directories without an open source are maintained by the bank: bic, non_working_days,
+// budget_classification. Only the backoffice workload may call it, after authenticating
+// and authorizing the employee.
+service ReferenceDataAdminService {
+  rpc ReplaceDirectory(ReplaceDirectoryRequest) returns (DirectoryInfo);
+}
+
+enum DirectorySource {
+  DIRECTORY_SOURCE_UNSPECIFIED = 0;
+  // Refreshed from the National Bank of Ukraine.
+  DIRECTORY_SOURCE_NBU = 1;
+  // Shipped with the service from an official document.
+  DIRECTORY_SOURCE_BUILT_IN = 2;
+  // Maintained by bank employees.
+  DIRECTORY_SOURCE_BANK = 3;
+}
+
+message DirectoryInfo {
+  string code = 1;
+  string name = 2;
+  DirectorySource source = 3;
+  // Grows with every content change; 0 while the directory was never loaded.
+  int64 version = 4;
+  int32 active_entries = 5;
+  // Last successful comparison with the source.
+  google.protobuf.Timestamp checked_at = 6;
+  google.protobuf.Timestamp changed_at = 7;
+  // Set while the last refresh failed; entries of the previous version stay available.
+  optional string last_error = 8;
+}
+
+message ListDirectoriesRequest {}
+message ListDirectoriesResponse { repeated DirectoryInfo directories = 1; }
+
+message Entry {
+  string code = 1;
+  string name = 2;
+  map<string, string> attributes = 3;
+  // False for a code that disappeared from the source. Do not accept it in new documents.
+  bool active = 4;
+}
+
+message ListEntriesRequest {
+  string directory = 1;
+  // Case-insensitive code prefix or part of the name; at most 100 characters.
+  string query = 2;
+  bool include_inactive = 3;
+  // Defaults to 100; an explicit size must be 1..500.
+  optional int32 page_size = 4;
+  string page_token = 5;
+}
+message ListEntriesResponse {
+  repeated Entry entries = 1;
+  string next_page_token = 2;
+  int64 version = 3;
+}
+
+message EntryKey { string directory = 1; string code = 2; }
+
+enum LookupStatus {
+  LOOKUP_STATUS_UNSPECIFIED = 0;
+  LOOKUP_STATUS_FOUND = 1;
+  // The loaded directory does not contain the code.
+  LOOKUP_STATUS_NOT_FOUND = 2;
+  // The directory is unknown or was never loaded, so nothing can be concluded.
+  LOOKUP_STATUS_UNAVAILABLE = 3;
+}
+message LookupEntriesRequest { repeated EntryKey keys = 1; }
+message LookupResult {
+  EntryKey key = 1;
+  LookupStatus status = 2;
+  Entry entry = 3;
+}
+// Results follow the request order.
+message LookupEntriesResponse { repeated LookupResult results = 1; }
+
+message GetOfficialRatesRequest {
+  // YYYY-MM-DD; defaults to the current day in Kyiv.
+  optional string date = 1;
+  // Alphabetic codes; empty returns every rate. UAH is always 1.
+  repeated string currencies = 2;
+}
+message OfficialRates {
+  // Day the rates were set for. It can precede the requested day by up to 10 days.
+  string date = 1;
+  repeated OfficialRate rates = 2;
+}
+message OfficialRate {
+  string currency = 1;
+  string numeric_code = 2;
+  string name = 3;
+  // Exact decimal hryvnia amount for one unit.
+  string uah_per_unit = 4;
+}
+
+message ReplaceDirectoryRequest {
+  string directory = 1;
+  // Canonical UUID of the authenticated employee.
+  string employee_id = 2;
+  // Version the employee edited; 0 for the first load.
+  int64 expected_version = 3;
+  // The whole new content, 1..50000 entries.
+  repeated NewEntry entries = 4;
+}
+message NewEntry {
+  string code = 1;
+  string name = 2;
+  map<string, string> attributes = 3;
+}

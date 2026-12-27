@@ -1,0 +1,31 @@
+{
+ "code": "settlement_participants",
+ "name": "Учасники розрахунків поза реєстром банків",
+ "basis": "Коди НБУ та Казначейства",
+ "entries": [
+  {
+   "code": "300001",
+   "name": "Національний банк України",
+   "attributes": {
+    "ACTIVE": "true",
+    "TYPE": "CENTRAL_BANK"
+   }
+  },
+  {
+   "code": "820172",
+   "name": "Державна казначейська служба України, м. Київ",
+   "attributes": {
+    "ACTIVE": "true",
+    "TYPE": "TREASURY"
+   }
+  },
+  {
+   "code": "899998",
+   "name": "Казначейство України (ел. адм. подат.)",
+   "attributes": {
+    "ACTIVE": "true",
+    "TYPE": "TREASURY"
+   }
+  }
+ ]
+}
