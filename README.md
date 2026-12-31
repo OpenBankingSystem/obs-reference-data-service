@@ -1,6 +1,6 @@
 # OBS Reference Data Service
 
-Спільні довідники та офіційні курси валют для сервісів OBS. Java 25, Spring Boot 4.0.8, Spring Data JPA, PostgreSQL 18, Flyway, Spring gRPC.
+Спільні довідники та офіційні курси валют для сервісів OBS. Java 25, Spring Boot 4.0.11, Spring Data JPA, PostgreSQL 18, Flyway, Spring gRPC.
 
 ## Довідники
 
